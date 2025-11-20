@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+
+{% block title %}Your Basket | Floral Shop{% endblock %}
+
+{% block content %}
+    <h2>Checkout</h2>
+    <div class="form-wrapper">
+        <form method="POST">
+            {{ form.hidden_tag() }}
+            <div class="form-group">
+                {{ form.name.label }}<br>
+                {{ form.name(class_='form-control') }}
+                {% for error in form.name.errors %}
+                    <div class="text-danger">{{ error }}</div>
+                {% endfor %}
+            </div>
+            
+            <div class="form-group">
+                {{ form.address.label }}<br>
+                {{ form.address(class_='form-control') }}
+                {% for error in form.address.errors %}
+                    <div class="text-danger">{{ error }}</div>
+                {% endfor %}
+            </div>
+
+            <div class="form-group">
+                {{ form.postcode.label }}<br>
+                {{ form.postcode(class_='form-control') }}
+                {% for error in form.postcode.errors %}
+                    <div class="text-danger">{{ error }}</div>
+                {% endfor %}
+            </div>
+
+            <div class="form-group">
+                {{ form.email_address.label }}<br>
+                {{ form.email_address(class_='form-control') }}
+                {% for error in form.email_address.errors %}
+                    <div class="text-danger">{{ error }}</div>
+                {% endfor %}
+            </div>
+            
+            <div class="form-group">
+                {{ form.card_number.label }}<br>
+                {{ form.card_number(class_='form-control') }}
+                {% for error in form.card_number.errors %}
+                    <div class="text-danger">{{ error }}</div>
+                {% endfor %}
+            </div>
+            <br>
+            {{ form.submit(class_='btn-payment') }}
+        </form> 
+        
+        <!-- Order Summary Pop-Up -->
+        <button id="toggleSummaryBtn" class="toggle-button">🛒 Order Summary</button>
+        <div id="orderSummary" class="order-summary-container">
+            <div class="order-summary-card">
+                <br>
+                <h5 class="summary-title">Items:</h5>
+                {% if basket %}
+                    <ul class="summary-list">
+                        {% for item in basket %}
+                            <li class="summary-item">
+                                <span>{{ item.name }} x{{ item.quantity }}</span>
+                                <strong>£{{ '%.2f'|format(item.price * item.quantity) }}</strong>
+                            </li>
+                        {% endfor %}
+                    </ul>
+                    <div class="summary-total">
+                        <span>Total:</span>
+                        <span>£{{ '%.2f'|format(total_cost) }}</span>
+                    </div>
+                {% else %}
+                    <p>No items in basket.</p>
+                {% endif %}
+            </div>          
+        </div>
+    </div>       
+{% endblock %}

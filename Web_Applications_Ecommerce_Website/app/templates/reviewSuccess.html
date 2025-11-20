@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}Your Basket | Floral Shop{% endblock %}
+
+{% block content %}
+    <div class="review-content">
+        <h2>Thanks for your review!</h2>
+        <p>Your thoughts on "{{ flower.name }}" were submitted 🌼 :</p>
+        <blockquote>{{ review }}</blockquote>
+        <a href="{{ url_for('galleryPage') }}" class="btn-return-shop">Return to shop</a>
+    </div>
+{% endblock %}

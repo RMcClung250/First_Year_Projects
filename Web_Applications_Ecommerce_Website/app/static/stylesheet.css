@@ -1,0 +1,354 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fce4ec;
+}
+
+.card-body{
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card-title {
+    font-weight: bold;
+    font-size: 1.2;
+}
+
+.card-text {
+    font-size: 0.95;
+}
+
+.tbl-basket{
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+    font-family: sans-serif;
+}
+
+.tbl-header {
+    background-color: #a8b9a3; 
+    color: white;
+}
+
+.tbl-basket th {
+    border: 1px solid #dee2e6;
+    padding: 0.75rem;
+    text-align: center;
+}
+
+.tbl-basket td{
+    border: 1px solid #dee2e6;
+    padding: 0.75rem;
+    text-align: center;
+    background-color: white;
+}
+
+.custom-table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+  
+
+.card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    box-shadow: 0 0 10px #f8bbd0;
+}
+
+.btn-add-basket {
+    background-color: #f48fb1;
+    border: none;
+    border-radius: 8px;
+    padding: 4px 10px;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.btn-add-basket:hover {
+    background-color: #ec407a;
+}
+
+.btn-view{
+    background-color: #f48fb1;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    padding: 4px 10px;
+}
+
+.btn-view:hover{
+    background-color: #ec407a;
+}
+
+.btn-basket {
+    background-color: #a8b9a3;
+    color: white;
+    border: none;
+    padding: 4px 10px;
+    font-weight: bold;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+  
+.btn-basket:hover {
+    background-color: #6d8b74;
+}
+
+.btn-sort{
+    display: inline-block;
+    padding: 6px 12px;
+    font-weight: 400;
+    color: #a8b9a3;
+    background-color: transparent;
+    border: 1px solid #a8b9a3;
+    border-radius: 4px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-sort:hover{
+    background-color: #a8b9a3;
+    color: white;
+    border-color: #a8b9a3;
+}
+
+.btn-checkout{
+    background-color: #a8b9a3;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    padding: 4px 10px;
+}
+
+.btn-checkout:hover{
+    background-color: #91a68b;
+}
+
+.btn-payment{
+    background-color: #a8b9a3;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    padding: 4px 10px;
+}
+
+.btn-payment:hover{
+    background-color: #91a68b;
+}
+
+.review-content{
+    max-width: 1200px;
+    max-height: 1200px;
+}
+
+.btn-review{
+    background-color: #f48fb1;
+    border: none;
+    border-radius: 8px;
+    padding: 4px 10px;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.btn-review:hover {
+    background-color: #ec407a;
+}
+
+.btn-return-shop{
+    background-color: #a8b9a3;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    padding: 4px 10px;
+}
+
+.btn-return-shop:hover{
+    background-color: #91a68b;
+}
+
+.btn-remove {
+    background-color: white;
+    border: 1px solid white;
+    color: white;
+    border-radius: 16px;
+    padding: 5px 10px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.btn-remove:hover{
+    background-color: red;
+    color: red;
+}
+
+.badge {
+    background-color: #f06292 !important;
+    color: white;
+    border-radius: 10px;
+    font-size: 0.8rem;
+}
+  
+h2 {
+    animation: fadeInDown 1s ease;
+}
+
+.content {
+    background-color: #fce4ec;
+    max-width: 1200px;       
+    margin: 24px auto;   
+    padding: 20px;   
+}
+
+.header-shop{
+    display: flex;                          
+    justify-content: space-between;        
+    align-items: center;                   
+    padding-top: 16px;                     
+    padding-bottom: 16px;
+    padding-left: 24px;                    
+    padding-right: 24px;
+    border-bottom: 1px solid #dee2e6;      
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+    background-color: #fff;                
+}
+
+.order-summary-container {
+    position: fixed;
+    top: 160px; 
+    right: -320px;
+    width: 300px;
+    background-color: #fff;
+    border-left: 1px solid #ccc;
+    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    z-index: 999;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.order-summary-card {
+    font-family: Arial, sans-serif;
+}
+
+.order-summary-container.show {
+    right: 100px;
+}
+
+.toggle-button {
+    position: fixed;
+    top: 160px;
+    right: 100px;
+    z-index: 1000;
+    background-color: white;
+    color: #f48fb1;
+    border: #f06292;
+    padding: 10px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.summary-title {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.summary-list {
+    list-style: none;
+    padding: 0;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.summary-total {
+    font-weight: bold;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.form-wrapper {
+    max-width: 500px;
+    margin-left: 0; 
+    padding-left: 15px; 
+}
+
+.flower-reviews {
+    margin-top: 20px;
+}
+
+.review-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.review-card {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+}
+
+.review-content p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.review-footer {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 14px;
+    color: #91a68b;
+    margin-top: 10px;
+}
+
+.review-date {
+    font-style: italic;
+    color: #91a68b;
+}
+
+.review-card::before {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #91a68b;
+    margin-bottom: 10px;
+}
+
+
+/* Fade-in and slide-down effect*/
+@keyframes fadeInDown {
+    from {
+      opacity: 0;
+      transform: translateY(-15px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+}
